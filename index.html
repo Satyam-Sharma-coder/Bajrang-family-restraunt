@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>बजरंग फैमिली रेस्टोरेंट</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <img src="banner2.png" alt="banner">
+</header>
+
+<div class="menu">
+  
+  <!-- 🍜 ब्रेकफास्ट -->
+<h2>🍜 ब्रेकफास्ट</h2>
+
+<div class="item">
+  <span class="name">पनीर पकोड़ा</span>
+  <span class="price">₹90</span>
+  <div class="controls">
+    <button onclick="removeItem('paneer_pakoda')">-</button>
+    <span id="qty-paneer_pakoda">0</span>
+    <button onclick="addToCart('paneer_pakoda',90,'पनीर पकोड़ा')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">पोहे</span>
+  <span class="price">₹50</span>
+  <div class="controls">
+    <button onclick="removeItem('poha')">-</button>
+    <span id="qty-poha">0</span>
+    <button onclick="addToCart('poha',50,'पोहे')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">मैगी</span>
+  <span class="price">₹60</span>
+  <div class="controls">
+    <button onclick="removeItem('maggi')">-</button>
+    <span id="qty-maggi">0</span>
+    <button onclick="addToCart('maggi',60,'मैगी')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">चाय</span>
+  <span class="price">₹20</span>
+  <div class="controls">
+    <button onclick="removeItem('chai')">-</button>
+    <span id="qty-chai">0</span>
+    <button onclick="addToCart('chai',20,'चाय')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">ब्लैक टी</span>
+  <span class="price">₹30</span>
+  <div class="controls">
+    <button onclick="removeItem('black_tea')">-</button>
+    <span id="qty-black_tea">0</span>
+    <button onclick="addToCart('black_tea',30,'ब्लैक टी')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">ब्लैक कॉफी</span>
+  <span class="price">₹40</span>
+  <div class="controls">
+    <button onclick="removeItem('black_coffee')">-</button>
+    <span id="qty-black_coffee">0</span>
+    <button onclick="addToCart('black_coffee',40,'ब्लैक कॉफी')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">लस्सी</span>
+  <span class="price">₹50</span>
+  <div class="controls">
+    <button onclick="removeItem('lassi')">-</button>
+    <span id="qty-lassi">0</span>
+    <button onclick="addToCart('lassi',50,'लस्सी')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">वेज कटलेट</span>
+  <span class="price">₹90</span>
+  <div class="controls">
+    <button onclick="removeItem('veg_cutlet')">-</button>
+    <span id="qty-veg_cutlet">0</span>
+    <button onclick="addToCart('veg_cutlet',90,'वेज कटलेट')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">छोले भटूरे</span>
+  <span class="price">₹40</span>
+  <div class="controls">
+    <button onclick="removeItem('chole_bhature')">-</button>
+    <span id="qty-chole_bhature">0</span>
+    <button onclick="addToCart('chole_bhature',40,'छोले भटूरे')">+</button>
+  </div>
+</div>
+
+
+<!-- 🥞 साउथ इंडियन -->
+<h2>🥞 साउथ इंडियन</h2>
+
+<div class="item">
+  <span class="name">प्लेन डोसा</span>
+  <span class="price">₹60</span>
+  <div class="controls">
+    <button onclick="removeItem('plain_dosa')">-</button>
+    <span id="qty-plain_dosa">0</span>
+    <button onclick="addToCart('plain_dosa',60,'प्लेन डोसा')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">मसाला डोसा</span>
+  <span class="price">₹80</span>
+  <div class="controls">
+    <button onclick="removeItem('masala_dosa')">-</button>
+    <span id="qty-masala_dosa">0</span>
+    <button onclick="addToCart('masala_dosa',80,'मसाला डोसा')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">पनीर डोसा</span>
+  <span class="price">₹100</span>
+  <div class="controls">
+    <button onclick="removeItem('paneer_dosa')">-</button>
+    <span id="qty-paneer_dosa">0</span>
+    <button onclick="addToCart('paneer_dosa',100,'पनीर डोसा')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">पनीर बटर डोसा</span>
+  <span class="price">₹130</span>
+  <div class="controls">
+    <button onclick="removeItem('paneer_butter_dosa')">-</button>
+    <span id="qty-paneer_butter_dosa">0</span>
+    <button onclick="addToCart('paneer_butter_dosa',130,'पनीर बटर डोसा')">+</button>
+  </div>
+</div>
+
+
+<!-- 🍔 फास्ट फूड -->
+<h2>🍔 फास्ट फूड</h2>
+
+<div class="item">
+  <span class="name">पाव भाजी</span>
+  <span class="price">₹60</span>
+  <div class="controls">
+    <button onclick="removeItem('pav_bhaji')">-</button>
+    <span id="qty-pav_bhaji">0</span>
+    <button onclick="addToCart('pav_bhaji',60,'पाव भाजी')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">बर्गर</span>
+  <span class="price">₹60</span>
+  <div class="controls">
+    <button onclick="removeItem('burger')">-</button>
+    <span id="qty-burger">0</span>
+    <button onclick="addToCart('burger',60,'बर्गर')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">चाउमीन</span>
+  <span class="price">₹50</span>
+  <div class="controls">
+    <button onclick="removeItem('chowmein')">-</button>
+    <span id="qty-chowmein">0</span>
+    <button onclick="addToCart('chowmein',50,'चाउमीन')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">पिज्जा</span>
+  <span class="price">₹120</span>
+  <div class="controls">
+    <button onclick="removeItem('pizza')">-</button>
+    <span id="qty-pizza">0</span>
+    <button onclick="addToCart('pizza',120,'पिज्जा')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">वेज कॉर्न पिज्जा</span>
+  <span class="price">₹160</span>
+  <div class="controls">
+    <button onclick="removeItem('corn_pizza')">-</button>
+    <span id="qty-corn_pizza">0</span>
+    <button onclick="addToCart('corn_pizza',160,'वेज कॉर्न पिज्जा')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">पनीर चीज पिज्जा</span>
+  <span class="price">₹200</span>
+  <div class="controls">
+    <button onclick="removeItem('paneer_pizza')">-</button>
+    <span id="qty-paneer_pizza">0</span>
+    <button onclick="addToCart('paneer_pizza',200,'पनीर चीज पिज्जा')">+</button>
+  </div>
+</div>
+  
+  
+<!-- 🍛 इंडियन-->
+  <h2>🍛 इंडियन सब्ज़ी</h2>
+
+<div class="item">
+  <span class="name">दाल फ्राई</span>
+  <span class="price">₹80</span>
+  <div class="controls">
+    <button onclick="removeItem('dal_fry')">-</button>
+    <span id="qty-dal_fry">0</span>
+    <button onclick="addToCart('dal_fry',80,'दाल फ्राई')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">दाल तड़का</span>
+  <span class="price">₹100</span>
+  <div class="controls">
+    <button onclick="removeItem('dal_tadka')">-</button>
+    <span id="qty-dal_tadka">0</span>
+    <button onclick="addToCart('dal_tadka',100,'दाल तड़का')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">दाल मखनी</span>
+  <span class="price">₹140</span>
+  <div class="controls">
+    <button onclick="removeItem('dal_makhni')">-</button>
+    <span id="qty-dal_makhni">0</span>
+    <button onclick="addToCart('dal_makhni',140,'दाल मखनी')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">दाल उड़द-चना</span>
+  <span class="price">₹90</span>
+  <div class="controls">
+    <button onclick="removeItem('dal_udad_chana')">-</button>
+    <span id="qty-dal_udad_chana">0</span>
+    <button onclick="addToCart('dal_udad_chana',90,'दाल उड़द-चना')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">आलू-जीरा</span>
+  <span class="price">₹80</span>
+  <div class="controls">
+    <button onclick="removeItem('aloo_jeera')">-</button>
+    <span id="qty-aloo_jeera">0</span>
+    <button onclick="addToCart('aloo_jeera',80,'आलू-जीरा')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">आलू-गोभी</span>
+  <span class="price">₹90</span>
+  <div class="controls">
+    <button onclick="removeItem('aloo_gobi')">-</button>
+    <span id="qty-aloo_gobi">0</span>
+    <button onclick="addToCart('aloo_gobi',90,'आलू-गोभी')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">आलू-छोले</span>
+  <span class="price">₹100</span>
+  <div class="controls">
+    <button onclick="removeItem('aloo_chole')">-</button>
+    <span id="qty-aloo_chole">0</span>
+    <button onclick="addToCart('aloo_chole',100,'आलू-छोले')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">मिक्स वेज</span>
+  <span class="price">₹160</span>
+  <div class="controls">
+    <button onclick="removeItem('mix_veg')">-</button>
+    <span id="qty-mix_veg">0</span>
+    <button onclick="addToCart('mix_veg',160,'मिक्स वेज')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">मलाई कोफ्ता</span>
+  <span class="price">₹200</span>
+  <div class="controls">
+    <button onclick="removeItem('malai_kofta')">-</button>
+    <span id="qty-malai_kofta">0</span>
+    <button onclick="addToCart('malai_kofta',200,'मलाई कोफ्ता')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">सेव टमाटर</span>
+  <span class="price">₹90</span>
+  <div class="controls">
+    <button onclick="removeItem('sev_tamatar')">-</button>
+    <span id="qty-sev_tamatar">0</span>
+    <button onclick="addToCart('sev_tamatar',90,'सेव टमाटर')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">सेव भाजी</span>
+  <span class="price">₹100</span>
+  <div class="controls">
+    <button onclick="removeItem('sev_bhaji')">-</button>
+    <span id="qty-sev_bhaji">0</span>
+    <button onclick="addToCart('sev_bhaji',100,'सेव भाजी')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">पालक पनीर</span>
+  <span class="price">₹140</span>
+  <div class="controls">
+    <button onclick="removeItem('palak_paneer')">-</button>
+    <span id="qty-palak_paneer">0</span>
+    <button onclick="addToCart('palak_paneer',140,'पालक पनीर')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">मटर पनीर</span>
+  <span class="price">₹120</span>
+  <div class="controls">
+    <button onclick="removeItem('matar_paneer')">-</button>
+    <span id="qty-matar_paneer">0</span>
+    <button onclick="addToCart('matar_paneer',120,'मटर पनीर')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">छोले पनीर</span>
+  <span class="price">₹130</span>
+  <div class="controls">
+    <button onclick="removeItem('chole_paneer')">-</button>
+    <span id="qty-chole_paneer">0</span>
+    <button onclick="addToCart('chole_paneer',130,'छोले पनीर')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">पनीर बटर मसाला</span>
+  <span class="price">₹200</span>
+  <div class="controls">
+    <button onclick="removeItem('paneer_butter')">-</button>
+    <span id="qty-paneer_butter">0</span>
+    <button onclick="addToCart('paneer_butter',200,'पनीर बटर मसाला')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">कड़ाही पनीर</span>
+  <span class="price">₹180</span>
+  <div class="controls">
+    <button onclick="removeItem('kadai_paneer')">-</button>
+    <span id="qty-kadai_paneer">0</span>
+    <button onclick="addToCart('kadai_paneer',180,'कड़ाही पनीर')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">शाही पनीर</span>
+  <span class="price">₹200</span>
+  <div class="controls">
+    <button onclick="removeItem('shahi_paneer')">-</button>
+    <span id="qty-shahi_paneer">0</span>
+    <button onclick="addToCart('shahi_paneer',200,'शाही पनीर')">+</button>
+  </div>
+</div>
+
+<div class="item">
+  <span class="name">पनीर भुर्जी</span>
+  <span class="price">₹200</span>
+  <div class="controls">
+    <button onclick="removeItem('paneer_bhurji')">-</button>
+    <span id="qty-paneer_bhurji">0</span>
+    <button onclick="addToCart('paneer_bhurji',200,'पनीर भुर्जी')">+</button>
+  </div>
+</div>
+  
+  <!-- 🥖 रोटी -->
+  <h2>🥖 रोटी</h2>
+  
+  <div class="item">
+    <span class="name">तवा रोटी</span>
+    <span class="price">₹8</span>
+    <div class="controls">
+      <button onclick="removeItem('tawa_roti')">-</button>
+      <span id="qty-tawa_roti">0</span>
+      <button onclick="addToCart('tawa_roti',8,'तवा रोटी')">+</button>
+    </div>
+  </div>
+  
+  <div class="item">
+    <span class="name">तवा बटर रोटी</span>
+    <span class="price">₹12</span>
+    <div class="controls">
+      <button onclick="removeItem('butter_roti')">-</button>
+      <span id="qty-butter_roti">0</span>
+      <button onclick="addToCart('butter_roti',12,'तवा बटर रोटी')">+</button>
+    </div>
+  </div>
+  
+  <div class="item">
+    <span class="name">तंदूरी रोटी</span>
+    <span class="price">₹10</span>
+    <div class="controls">
+      <button onclick="removeItem('tandoori_roti')">-</button>
+      <span id="qty-tandoori_roti">0</span>
+      <button onclick="addToCart('tandoori_roti',10,'तंदूरी रोटी')">+</button>
+    </div>
+  </div>
+  
+  <div class="item">
+    <span class="name">तंदूरी बटर रोटी</span>
+    <span class="price">₹15</span>
+    <div class="controls">
+      <button onclick="removeItem('tandoori_butter')">-</button>
+      <span id="qty-tandoori_butter">0</span>
+      <button onclick="addToCart('tandoori_butter',15,'तंदूरी बटर रोटी')">+</button>
+    </div>
+  </div>
+  
+  <div class="item">
+    <span class="name">मिस्सी रोटी</span>
+    <span class="price">₹20</span>
+    <div class="controls">
+      <button onclick="removeItem('missi_roti')">-</button>
+      <span id="qty-missi_roti">0</span>
+      <button onclick="addToCart('missi_roti',25,'मिस्सी रोटी')">+</button>
+    </div>
+  </div>
+  
+  <div class="item">
+    <span class="name">मिस्सी बटर रोटी</span>
+    <span class="price">₹25</span>
+    <div class="controls">
+      <button onclick="removeItem('butter_roti')">-</button>
+      <span id="qty-butter_roti">0</span>
+      <button onclick="addToCart('butter_roti',12,'तवा बटर रोटी')">+</button>
+    </div>
+  </div>
+  
+  <!-- 🍚 चावल -->
+  <h2>🍚 चावल</h2>
+  
+  <div class="item">
+    <span class="name">सादा चावल</span>
+    <span class="price">₹50</span>
+    <div class="controls">
+      <button onclick="removeItem('plain_rice')">-</button>
+      <span id="qty-plain_rice">0</span>
+      <button onclick="addToCart('plain_rice',50,'सादा चावल')">+</button>
+    </div>
+  </div>
+  
+  <div class="item">
+    <span class="name">जीरा चावल</span>
+    <span class="price">₹70</span>
+    <div class="controls">
+      <button onclick="removeItem('jeera_rice')">-</button>
+      <span id="qty-jeera_rice">0</span>
+      <button onclick="addToCart('jeera_rice',70,'जीरा चावल')">+</button>
+    </div>
+  </div>
+  
+  <div class="item">
+    <span class="name">वेज पुलाव</span>
+    <span class="price">₹90</span>
+    <div class="controls">
+      <button onclick="removeItem('veg_pulao')">-</button>
+      <span id="qty-veg_pulao">0</span>
+      <button onclick="addToCart('veg_pulao',90,'वेज पुलाव')">+</button>
+    </div>
+  </div>
+  
+  <!-- 🥗 रायता -->
+  <h2>🥗 रायता</h2>
+  
+  <div class="item">
+    <span class="name">रायता बूंदी</span>
+    <span class="price">₹50</span>
+    <div class="controls">
+      <button onclick="removeItem('boondi_raita')">-</button>
+      <span id="qty-boondi_raita">0</span>
+      <button onclick="addToCart('boondi_raita',50,'रायता बूंदी')">+</button>
+    </div>
+  </div>
+  
+  <div class="item">
+    <span class="name">प्याज रायता</span>
+    <span class="price">₹60</span>
+    <div class="controls">
+      <button onclick="removeItem('pyaz_raita')">-</button>
+      <span id="qty-pyaz_raita">0</span>
+      <button onclick="addToCart('pyaz_raita',60,'प्याज रायता')">+</button>
+    </div>
+  </div>
+  
+  <div class="item">
+    <span class="name">मिक्स रायता</span>
+    <span class="price">₹80</span>
+    <div class="controls">
+      <button onclick="removeItem('mix_raita')">-</button>
+      <span id="qty-mix_raita">0</span>
+      <button onclick="addToCart('mix_raita',80,'मिक्स रायता')">+</button>
+    </div>
+  </div>
+  
+  <!-- 🥗 सलाद -->
+  <h2>🥗 सलाद</h2>
+  
+  <div class="item">
+    <span class="name">प्याज सलाद</span>
+    <span class="price">₹40</span>
+    <div class="controls">
+      <button onclick="removeItem('pyaz_salad')">-</button>
+      <span id="qty-pyaz_salad">0</span>
+      <button onclick="addToCart('pyaz_salad',40,'प्याज सलाद')">+</button>
+    </div>
+  </div>
+  
+  <div class="item">
+    <span class="name">ग्रीन सलाद</span>
+    <span class="price">₹50</span>
+    <div class="controls">
+      <button onclick="removeItem('green_salad')">-</button>
+      <span id="qty-green_salad">0</span>
+      <button onclick="addToCart('green_salad',50,'ग्रीन सलाद')">+</button>
+    </div>
+  </div>
+  
+
+
+  
+</div>
+
+<div class="cart">
+  <h3>🛒 आपका ऑर्डर</h3>
+  <ul id="cart-list"></ul>
+  <p id="total">कुल: ₹0</p>
+</div>
+
+<button class="order-btn" onclick="placeOrder()">
+  📲 Order on WhatsApp
+</button>
+
+<!-- Popup -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <h3>🧾 Order Summary</h3>
+    <div id="popup-items"></div>
+    <p id="popup-total"></p>
+
+    <button class="confirm-btn" onclick="confirmOrder()">Confirm</button>
+    <button class="cancel-btn" onclick="closePopup()">Cancel</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
